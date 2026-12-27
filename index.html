@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Amutha Daily Needs</title>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+Thambi+2:wght@700;800&family=Mukta+Malar:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="./css/styles.css">
+</head>
+<body>
+<header><h1>Amutha Daily Needs</h1><p>Your online general store</p><nav class="tabs"><a href="#home">Home</a><a href="#shop">Shop</a></nav></header>
+<main id="home">
+  <h2>Daily needs, ordered on WhatsApp</h2>
+  <p>Amutha Daily Needs is an online general store for your everyday household items. See what is in stock, then send us your order on WhatsApp.</p>
+  <a class="go" href="#shop">See items in stock</a>
+  <h2>How to order</h2>
+  <ol><li>Check the items in the Shop page.</li><li>Tap “Buy on WhatsApp” to join our group.</li><li>Send the item names and quantities you need.</li></ol>
+  <h2>Customer ratings</h2>
+  <small>These are example reviews, not from real customers.</small><br>
+  <blockquote><div class="stars" role="img" aria-label="5 out of 5 stars">★★★★★</div><p>Easy to check what is available before ordering.</p><small>Demo user 1, sample review</small></blockquote>
+  <blockquote><div class="stars" role="img" aria-label="4 out of 5 stars">★★★★☆</div><p>Ordering on WhatsApp is simple.</p><small>Demo user 2, sample review</small></blockquote>
+  <blockquote><div class="stars" role="img" aria-label="5 out of 5 stars">★★★★★</div><p>Handy for monthly grocery shopping.</p><small>Demo user 3, sample review</small></blockquote>
+</main>
+<main id="shop" hidden>
+  <input id="search" type="search" placeholder="Search for rice, soap, milk…" aria-label="Search items">
+  <nav id="cats" aria-label="Categories"></nav>
+  <p id="msg" role="status">Loading items…</p>
+  <div id="grid"></div>
+</main>
+<a id="buy" target="_blank" rel="noopener"><img class="whatsapp-logo" src="./images/whatsapp-logo.png" alt="WhatsApp logo"> Buy on WhatsApp</a>
+
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+<script src="./js/app.js"></script>
+</body>
+</html>
